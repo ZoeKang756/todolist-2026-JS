@@ -1,0 +1,119 @@
+{
+  "info": {
+    "_postman_id": "9bd23762-9e49-4bad-af67-b2bb11590ecf",
+    "name": "todolist-本地端",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "9988810"
+  },
+  "item": [
+    {
+      "name": "取得所有todos",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "新增todos",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "aaa",
+              "type": "text",
+              "uuid": "80b47741-97ad-4e0d-9254-0b55715dd7f1"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:3007/todos",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "3007",
+          "path": [
+            "todos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "編輯一筆資料",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:3005/todos/xxxx",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "3005",
+          "path": [
+            "todos",
+            "xxxx"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "刪除一筆資料",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:3005/todos/xxxx",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "3005",
+          "path": [
+            "todos",
+            "xxxx"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "刪除全部",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:3005/todos",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "3005",
+          "path": [
+            "todos"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
